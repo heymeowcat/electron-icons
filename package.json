@@ -20,7 +20,7 @@
   "author": "heymeowcat",
   "license": "MIT",
   "dependencies": {
-    "canvas": "^2.11.0",
+    "canvas": "^3.2.1",
     "png-to-ico": "^2.1.8",
     "yargs": "^17.7.2"
   },
